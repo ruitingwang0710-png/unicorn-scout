@@ -1,0 +1,51 @@
+{
+  "_说明": "经历事实单元示例（全部为虚构）。一段经历一个单元；数组里的每句话都是之后可以被逐字引用的证据原句。导入：scout library import --file facts.json；用户核对后：scout library confirm。",
+  "facts": [
+    {
+      "id": "EDU-001",
+      "kind": "education",
+      "status": "ongoing",
+      "title": "人工智能专业 硕士",
+      "org": "示例大学",
+      "role": "硕士研究生",
+      "start_date": "2024.09",
+      "end_date": "2027.06",
+      "outcomes": ["主修机器学习、自然语言处理、人机交互课程"],
+      "metrics": [{"text": "GPA 3.7/4.0", "verifiable_by": "成绩单"}],
+      "skills": ["机器学习", "自然语言处理"],
+      "source": "学信网在读证明与成绩单"
+    },
+    {
+      "id": "INT-001",
+      "kind": "internship",
+      "status": "completed",
+      "title": "大模型产品评测实习",
+      "org": "示例科技",
+      "role": "产品评测实习生",
+      "start_date": "2025.06",
+      "end_date": "2025.09",
+      "responsibilities": ["负责对话类大模型产品的效果评测"],
+      "actions": [
+        "设计覆盖6个维度的评测标准并构建1200条测试集",
+        "对比评测3款竞品并输出badcase分析报告"
+      ],
+      "methods": ["人工评测与自动化评测结合", "Python脚本批量调用模型API"],
+      "outcomes": ["评测报告被产品团队采纳为版本验收依据"],
+      "metrics": [{"text": "测试集规模1200条", "verifiable_by": "实习证明与评测文档"}],
+      "function_tags": ["AI评测", "AI产品"],
+      "skills": ["大模型", "评测体系", "Prompt", "Python"],
+      "target_roles": ["大模型评测", "AI产品经理"],
+      "links": [],
+      "source": "实习证明与评测文档"
+    },
+    {
+      "kind": "project",
+      "status": "planned",
+      "title": "多智能体协作评测基准",
+      "role": "发起人",
+      "actions": ["计划构建多智能体协作场景的评测基准"],
+      "skills": ["Agent", "评测体系"],
+      "source": "个人计划（2026-02）"
+    }
+  ]
+}

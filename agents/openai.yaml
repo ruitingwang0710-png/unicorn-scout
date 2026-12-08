@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unicorn Scout"
+  short_description: "BOSS直聘 半自动求职：经历证据库、岗位匹配、招呼语、回复处理、定制简历（发送均需确认或授权）"
+  default_prompt: "用 unicorn-scout 看一下我的求职进展：先运行 status，告诉我现在到哪一步、下一步建议做什么。"

@@ -1,0 +1,6 @@
+{
+  "sections": [
+    {"title": "教育背景", "items": [{"fact_id": "EDU-001", "bullets": [{"text": "主修机器学习、自然语言处理、人机交互课程"}]}]},
+    {"title": "实习经历", "items": [{"fact_id": "INT-001", "bullets": [{"text": "负责对话类大模型产品的效果评测"}]}]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "job_id": "<岗位ID>",
+  "lang": "zh",
+  "summary": {"text": "<两三句个人简介，只概括被引用事实里有的内容>", "fact_ids": ["EDU-001", "INT-001"]},
+  "sections": [
+    {"title": "教育背景", "items": [{"fact_id": "EDU-001", "bullets": [{"text": "主修机器学习、自然语言处理、人机交互课程，GPA 3.7/4.0"}]}]},
+    {"title": "实习经历", "items": [{"fact_id": "INT-001", "bullets": [
+      {"text": "设计覆盖6个维度的大模型评测标准，构建1200条测试集"},
+      {"text": "对比评测3款竞品并输出badcase分析报告", "fact_ids": ["INT-001"]}
+    ]}]}
+  ],
+  "jd_mapping": [
+    {"requirement": "评测维度与测试集设计", "jd_quote": "<JD 原文片段>", "fact_ids": ["INT-001"], "note": "直接对应"},
+    {"requirement": "<没有对应经历的要求>", "jd_quote": "<JD 原文片段>", "fact_ids": [], "note": "<如实说明差距>"}
+  ]
+}

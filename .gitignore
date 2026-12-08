@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------------------
+# Private data - never commit. Unicorn Scout keeps everything personal under
+# private/ (or wherever UNICORN_SCOUT_HOME points). Only the two files that
+# explain the folder are tracked.
+# ---------------------------------------------------------------------------
+/private/*
+!/private/.gitignore
+!/private/README.md
+
+# databases, wherever they end up
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# credentials, sessions, browser state
+.env
+.env.*
+!.env.example
+*cookie*
+*.har
+storage_state*.json
+auth*.json
+*.pem
+*.key
+browser-profile/
+chrome-profile/
+user-data-dir/
+
+# anything explicitly marked private, and generated personal documents
+*.private.*
+*.local.json
+/resumes/
+/reports/
+/outbox/
+/master-resume/
+/portfolios/
+
+# tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+*.log

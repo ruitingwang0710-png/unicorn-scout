@@ -1,0 +1,4 @@
+# Everything in this folder is your private job-search data. Never commit it.
+*
+!.gitignore
+!README.md

@@ -1,0 +1,82 @@
+{
+  "preferences": {
+    "career_goal": "",
+    "target_functions": [],
+    "cities": [],
+    "job_types": [],
+    "keyword_suffix": "",
+    "hard": {
+      "degree": null,
+      "graduation_year": null,
+      "max_experience_years": null,
+      "min_monthly_salary": null,
+      "min_daily_wage": null,
+      "intern_days_per_week": null,
+      "intern_months": null,
+      "exclude_title_keywords": [],
+      "exclude_jd_keywords": [],
+      "exclude_companies": [],
+      "must_know": ["city"]
+    },
+    "confirmed_commitments": {
+      "start_date": null,
+      "intern_months": null,
+      "days_per_week": null,
+      "expected_salary": null
+    }
+  },
+  "discovery": {
+    "search_url": "https://www.zhipin.com/web/geek/job?query={query}&city={city_code}",
+    "max_functions": 5,
+    "titles_per_function": 3,
+    "max_keywords": 12,
+    "min_results": 8,
+    "expand_limit": 4,
+    "rerun_after_days": 3,
+    "max_pages_per_keyword": 3,
+    "page_delay_seconds": [5, 12],
+    "detail_batch": 10
+  },
+  "matching": {
+    "max_jd_chars": 2500,
+    "facts_per_job": 8,
+    "fact_chars": 420,
+    "weights": {"duties": 30, "skills": 25, "experience": 25, "transferable": 10, "growth": 10},
+    "recommend_min": 70,
+    "potential_min": 50,
+    "high_priority_min": 85,
+    "company_min": 50,
+    "company_weights": {
+      "business": 15, "ai_direction": 15, "growth": 15, "team_importance": 10,
+      "career_value": 15, "training": 10, "conversion": 10, "goal_fit": 10
+    }
+  },
+  "outreach": {
+    "greeting_max_chars": 180,
+    "greeting_min_facts": 2,
+    "greeting_max_facts": 3,
+    "max_similarity": 0.75,
+    "daily_send_cap": 15,
+    "min_seconds_between_sends": 45,
+    "grant_default_days": 3,
+    "grant_max_sends_cap": 30
+  },
+  "followup": {
+    "enabled": true,
+    "delay_hours": 24,
+    "send_hour_cst": 9,
+    "max_per_job": 1,
+    "max_chars": 160,
+    "max_similarity_to_greeting": 0.6,
+    "max_attempts": 2,
+    "retry_hours": 24,
+    "claim_timeout_minutes": 30,
+    "on_due_command": null,
+    "on_due_timeout_seconds": 900,
+    "launch_cooldown_minutes": 360
+  },
+  "resume": {
+    "default_lang": "zh",
+    "pdf_engine": "auto"
+  }
+}
