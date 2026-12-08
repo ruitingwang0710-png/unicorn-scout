@@ -190,6 +190,21 @@
      "titles": ["财务分析", "会计", "审计", "财务实习生", "FP&A", "税务"],
      "duties": ["编制报表并进行预算与经营分析", "完成核算、审计或税务工作", "支持业务财务决策"],
      "skills": ["财务分析", "会计", "Excel", "审计", "预算", "财务模型"],
-     "related": ["strategy", "investment", "data_analyst"]}
+     "related": ["strategy", "investment", "data_analyst", "internal_audit"]},
+    {"id": "it_audit", "name": "IT审计与科技风险", "category": "风控合规",
+     "titles": ["IT审计", "信息系统审计", "IT审计师", "科技风险", "IT风险管理", "信息科技风险", "IT内控", "IT审计实习生"],
+     "duties": ["执行IT一般控制与应用控制测试", "评估信息系统与数据安全风险并跟进整改", "支持SOX内控审计与外部审计配合"],
+     "skills": ["ITGC", "SOX", "内部控制", "信息安全", "风险评估", "审计", "SQL", "数据分析"],
+     "related": ["internal_audit", "ai_governance", "data_analyst", "finance"]},
+    {"id": "internal_audit", "name": "内部审计与内控", "category": "风控合规",
+     "titles": ["内部审计", "内审", "内控", "内控合规", "风险管理", "审计专员", "内审实习生", "风控合规"],
+     "duties": ["梳理业务流程并测试内部控制有效性", "开展专项审计并出具审计报告与整改建议", "识别运营与财务风险并推动整改"],
+     "skills": ["内部审计", "内部控制", "SOX", "流程梳理", "风险管理", "访谈", "数据分析", "审计报告"],
+     "related": ["it_audit", "finance", "ai_governance", "data_analyst"]},
+    {"id": "ai_governance", "name": "AI治理与合规", "category": "风控合规",
+     "titles": ["AI治理", "AI安全", "大模型安全", "算法合规", "AI合规", "模型风险管理", "AI伦理", "负责任AI", "AI安全研究", "算法治理"],
+     "duties": ["制定和落实AI系统的治理、合规与风险评估要求", "评估模型与Agent的安全性、可审计性和可追溯性", "跟踪AI监管与标准并转化为内部要求"],
+     "skills": ["AI治理", "AI安全", "合规", "风险评估", "模型评测", "审计", "EU AI Act", "大模型"],
+     "related": ["ai_eval", "it_audit", "internal_audit", "research_sci"]}
   ]
 }
